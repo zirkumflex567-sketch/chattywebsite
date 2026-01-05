@@ -1,0 +1,240 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2025-01-15T14:00:00Z",
+  "milestones": [
+    {
+      "phaseId": "0",
+      "phaseName": "Phase 0: Setup & Foundation",
+      "estimatedDays": 2,
+      "startDate": "2025-01-08",
+      "status": "not_started",
+      "tasks": [
+        {
+          "taskId": "0.1",
+          "title": "Project Initialization",
+          "subtasks": [
+            {
+              "id": "0.1.1",
+              "title": "Create Unity 6 project (URP)",
+              "completed": false,
+              "effort": "0.5d"
+            },
+            {
+              "id": "0.1.2",
+              "title": "Initialize Git repo + .gitignore",
+              "completed": false,
+              "effort": "0.5d"
+            },
+            {
+              "id": "0.1.3",
+              "title": "Create folder structure",
+              "completed": false,
+              "effort": "0.5d"
+            },
+            {
+              "id": "0.1.4",
+              "title": "Create Assembly Definitions",
+              "completed": false,
+              "effort": "1d"
+            }
+          ]
+        },
+        {
+          "taskId": "0.2",
+          "title": "Import Core Packages",
+          "subtasks": [
+            {
+              "id": "0.2.1",
+              "title": "Cinemachine, Input System, TextMesh Pro",
+              "completed": false,
+              "effort": "1d"
+            },
+            {
+              "id": "0.2.2",
+              "title": "Localization + Test Framework",
+              "completed": false,
+              "effort": "1d"
+            }
+          ]
+        },
+        {
+          "taskId": "0.3",
+          "title": "Configure Render Settings (URP)",
+          "subtasks": [
+            {
+              "id": "0.3.1",
+              "title": "Quality levels + shadows + post-processing",
+              "completed": false,
+              "effort": "1d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phaseId": "1",
+      "phaseName": "Phase 1: Core Vehicle Loop",
+      "estimatedDays": 3,
+      "startDate": "2025-01-10",
+      "status": "not_started",
+      "tasks": [
+        {
+          "taskId": "1.1",
+          "title": "Motorcycle Prefab & Controller",
+          "effort": "2d"
+        },
+        {
+          "taskId": "1.2",
+          "title": "Camera System (Cinemachine)",
+          "effort": "1d"
+        },
+        {
+          "taskId": "1.3",
+          "title": "Basic Arena & Spawner",
+          "effort": "1d"
+        }
+      ]
+    },
+    {
+      "phaseId": "2",
+      "phaseName": "Phase 2: Enemy Archetypes & AI",
+      "estimatedDays": 4,
+      "startDate": "2025-01-13",
+      "status": "not_started",
+      "tasks": [
+        {
+          "taskId": "2.1",
+          "title": "Enemy Assets & Rigging (4 archetypes)",
+          "effort": "2d"
+        },
+        {
+          "taskId": "2.2",
+          "title": "Enemy AI State Machine",
+          "effort": "1d"
+        },
+        {
+          "taskId": "2.3",
+          "title": "Horde Director & Wave System",
+          "effort": "1d"
+        }
+      ]
+    },
+    {
+      "phaseId": "3",
+      "phaseName": "Phase 3: Combat System",
+      "estimatedDays": 4,
+      "startDate": "2025-01-17",
+      "status": "not_started",
+      "tasks": [
+        {
+          "taskId": "3.1",
+          "title": "Auto-Fire & Manual Weapons",
+          "effort": "2d"
+        },
+        {
+          "taskId": "3.2",
+          "title": "Weapon VFX & Audio",
+          "effort": "1d"
+        },
+        {
+          "taskId": "3.3",
+          "title": "Damage & Feedback",
+          "effort": "1d"
+        }
+      ]
+    },
+    {
+      "phaseId": "4",
+      "phaseName": "Phase 4: Equipment & Meta",
+      "estimatedDays": 5,
+      "startDate": "2025-01-21",
+      "status": "not_started",
+      "tasks": [
+        {
+          "taskId": "4.1",
+          "title": "Loot Drop System",
+          "effort": "1d"
+        },
+        {
+          "taskId": "4.2",
+          "title": "Equipment Grid UI",
+          "effort": "2d"
+        },
+        {
+          "taskId": "4.3",
+          "title": "Save/Meta System",
+          "effort": "1d"
+        },
+        {
+          "taskId": "4.4",
+          "title": "Extraction Mechanic",
+          "effort": "1d"
+        }
+      ]
+    },
+    {
+      "phaseId": "5",
+      "phaseName": "Phase 5: Co-op & Polish",
+      "estimatedDays": 6,
+      "startDate": "2025-01-26",
+      "status": "not_started",
+      "tasks": [
+        {
+          "taskId": "5.1",
+          "title": "Split-Screen Camera",
+          "effort": "1d"
+        },
+        {
+          "taskId": "5.2",
+          "title": "Co-op Input & Quad Seats",
+          "effort": "1d"
+        },
+        {
+          "taskId": "5.3",
+          "title": "VFX & Audio Polish",
+          "effort": "1d"
+        },
+        {
+          "taskId": "5.4",
+          "title": "Localization (DE/EN)",
+          "effort": "1d"
+        },
+        {
+          "taskId": "5.5",
+          "title": "Settings Menu",
+          "effort": "1d"
+        }
+      ]
+    },
+    {
+      "phaseId": "6",
+      "phaseName": "Phase 6: QA & Launch",
+      "estimatedDays": 3,
+      "startDate": "2025-02-01",
+      "status": "not_started",
+      "tasks": [
+        {
+          "taskId": "6.1",
+          "title": "Playtesting & Bug Fixes",
+          "effort": "2d"
+        },
+        {
+          "taskId": "6.2",
+          "title": "Balance Tuning",
+          "effort": "1d"
+        },
+        {
+          "taskId": "6.3",
+          "title": "Final Polish & Documentation",
+          "effort": "1d"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "totalDays": 44,
+    "totalPhases": 7,
+    "startDate": "2025-01-08",
+    "estimatedEndDate": "2025-02-04"
+  }
+}

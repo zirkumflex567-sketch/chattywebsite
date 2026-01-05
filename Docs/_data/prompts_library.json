@@ -1,0 +1,283 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2025-01-15",
+  "prompts": [
+    {
+      "id": "0.1_project_structure",
+      "phase": 0,
+      "title": "Project Structure & Assembly Definitions",
+      "category": "Architecture",
+      "estimatedTime": 30,
+      "tool": "Codex/Claude",
+      "difficulty": "Easy",
+      "relatedDocs": ["04_Architecture_Modular.md"],
+      "description": "Generate folder structure and all .asmdef files for clean project organization"
+    },
+    {
+      "id": "0.2_input_system",
+      "phase": 0,
+      "title": "Input System Setup (PlayerActions.inputactions)",
+      "category": "Input",
+      "estimatedTime": 20,
+      "tool": "Codex",
+      "difficulty": "Medium",
+      "relatedDocs": ["03_TechStack_Unity6_URP.md"],
+      "description": "Create Input System ActionMap with motorcycle and co-op control schemes"
+    },
+    {
+      "id": "0.3_urp_settings",
+      "phase": 0,
+      "title": "URP Settings Configuration Script",
+      "category": "Rendering",
+      "estimatedTime": 30,
+      "tool": "Codex",
+      "difficulty": "Medium",
+      "relatedDocs": ["03_TechStack_Unity6_URP.md"],
+      "description": "Script to configure URP quality levels, shadows, bloom, and post-processing"
+    },
+    {
+      "id": "1.1_vehicle_controller",
+      "phase": 1,
+      "title": "Vehicle Controller (Motorcycle)",
+      "category": "Core",
+      "estimatedTime": 60,
+      "tool": "Codex",
+      "difficulty": "Medium",
+      "relatedDocs": ["06_Vehicles_Equipment.md"],
+      "description": "Implement kinematic vehicle movement with acceleration, rotation, and damping"
+    },
+    {
+      "id": "1.2_camera_system",
+      "phase": 1,
+      "title": "Cinemachine Camera + Reticle",
+      "category": "Camera",
+      "estimatedTime": 30,
+      "tool": "Codex",
+      "difficulty": "Easy",
+      "relatedDocs": ["06_Vehicles_Equipment.md"],
+      "description": "Setup 3rd-person follow camera with split-screen support for co-op"
+    },
+    {
+      "id": "1.3_arena_spawner",
+      "phase": 1,
+      "title": "Basic Wave Spawner",
+      "category": "Horde",
+      "estimatedTime": 45,
+      "tool": "Codex",
+      "difficulty": "Medium",
+      "relatedDocs": ["08_HordeDirector_Waves.md"],
+      "description": "Simple spawner that triggers waves every 60s, spawns placeholder enemies"
+    },
+    {
+      "id": "1.4_placeholder_enemies",
+      "phase": 1,
+      "title": "Placeholder Enemy AI (Minimal)",
+      "category": "Enemy",
+      "estimatedTime": 30,
+      "tool": "Codex",
+      "difficulty": "Easy",
+      "relatedDocs": ["07_Enemies_HordeDesign.md"],
+      "description": "Basic enemy that walks toward player, despawns if far away"
+    },
+    {
+      "id": "2.1_enemy_data_so",
+      "phase": 2,
+      "title": "Enemy Data ScriptableObject",
+      "category": "Data",
+      "estimatedTime": 30,
+      "tool": "Codex",
+      "difficulty": "Easy",
+      "relatedDocs": ["05_DataModel_ScriptableObjects.md"],
+      "description": "Create EnemyData SO template and instances for all 4 archetypes"
+    },
+    {
+      "id": "2.2_enemy_state_machine",
+      "phase": 2,
+      "title": "Enemy AI State Machine",
+      "category": "Enemy",
+      "estimatedTime": 60,
+      "tool": "Codex",
+      "difficulty": "Hard",
+      "relatedDocs": ["07_Enemies_HordeDesign.md"],
+      "description": "Implement state transitions (Idle, Chase, Attack, Retreat, Dead) with transitions"
+    },
+    {
+      "id": "2.3_archetype_ai",
+      "phase": 2,
+      "title": "4 Archetype-Specific AI Scripts",
+      "category": "Enemy",
+      "estimatedTime": 120,
+      "tool": "Codex",
+      "difficulty": "Hard",
+      "relatedDocs": ["07_Enemies_HordeDesign.md"],
+      "description": "Create BoarBruteAI, HyenaScoutAI, VultureMutantAI, ApeThrasherAI with unique behaviors"
+    },
+    {
+      "id": "2.4_horde_director",
+      "phase": 2,
+      "title": "Horde Director & Difficulty Curve",
+      "category": "Horde",
+      "estimatedTime": 60,
+      "tool": "Codex",
+      "difficulty": "Hard",
+      "relatedDocs": ["08_HordeDirector_Waves.md"],
+      "description": "Advanced spawn manager with difficulty scaling, enemy distribution, elite spawns"
+    },
+    {
+      "id": "3.1_autofire_weapon",
+      "phase": 3,
+      "title": "Auto-Fire Weapon System",
+      "category": "Combat",
+      "estimatedTime": 45,
+      "tool": "Codex",
+      "difficulty": "Hard",
+      "relatedDocs": ["09_Weapons_StatusEffects.md"],
+      "description": "Weapon that tracks targets and fires automatically with configurable rate"
+    },
+    {
+      "id": "3.2_manual_weapon",
+      "phase": 3,
+      "title": "Manual Weapon System",
+      "category": "Combat",
+      "estimatedTime": 45,
+      "tool": "Codex",
+      "difficulty": "Hard",
+      "relatedDocs": ["09_Weapons_StatusEffects.md"],
+      "description": "Player-controlled weapon with cooldown, aiming, and projectile instantiation"
+    },
+    {
+      "id": "3.3_weapon_vfx",
+      "phase": 3,
+      "title": "Weapon VFX & Audio",
+      "category": "VFX",
+      "estimatedTime": 45,
+      "tool": "Codex",
+      "difficulty": "Medium",
+      "relatedDocs": ["09_Weapons_StatusEffects.md"],
+      "description": "Muzzle flash particles, impact effects, weapon fire sounds, recoil feedback"
+    },
+    {
+      "id": "4.1_loot_drops",
+      "phase": 4,
+      "title": "Loot Drop & Pickup System",
+      "category": "Meta",
+      "estimatedTime": 30,
+      "tool": "Codex",
+      "difficulty": "Easy",
+      "relatedDocs": ["11_Save_Meta.md"],
+      "description": "Loot table, drop spawning, pickup collection with magnet radius"
+    },
+    {
+      "id": "4.2_equipment_grid_ui",
+      "phase": 4,
+      "title": "Equipment Grid UI",
+      "category": "UI",
+      "estimatedTime": 60,
+      "tool": "Codex",
+      "difficulty": "Hard",
+      "relatedDocs": ["10_UI_UX.md"],
+      "description": "Loadout screen with drag-drop equipment selection, slot visualization"
+    },
+    {
+      "id": "4.3_save_system",
+      "phase": 4,
+      "title": "Save/Load & Meta Progression",
+      "category": "Data",
+      "estimatedTime": 45,
+      "tool": "Codex",
+      "difficulty": "Hard",
+      "relatedDocs": ["11_Save_Meta.md"],
+      "description": "JSON save system, autosave, between-run currency (Scrap/Tech), vehicle unlocks"
+    },
+    {
+      "id": "4.4_run_summary",
+      "phase": 4,
+      "title": "Run Summary Screen",
+      "category": "UI",
+      "estimatedTime": 30,
+      "tool": "Codex",
+      "difficulty": "Medium",
+      "relatedDocs": ["10_UI_UX.md"],
+      "description": "End-of-run stats display, loot tally, award progression"
+    },
+    {
+      "id": "5.1_split_screen",
+      "phase": 5,
+      "title": "Split-Screen Camera Setup",
+      "category": "Camera",
+      "estimatedTime": 45,
+      "tool": "Codex",
+      "difficulty": "Hard",
+      "relatedDocs": ["10_UI_UX.md"],
+      "description": "Dual camera rendering, 40/60 split layout, HUD duplication"
+    },
+    {
+      "id": "5.2_coop_input",
+      "phase": 5,
+      "title": "Co-op Input Rebinding",
+      "category": "Input",
+      "estimatedTime": 45,
+      "tool": "Codex",
+      "difficulty": "Hard",
+      "relatedDocs": ["06_Vehicles_Equipment.md"],
+      "description": "Dual input manager, driver/gunner roles, dual controller support"
+    },
+    {
+      "id": "5.3_localization",
+      "phase": 5,
+      "title": "Localization Setup (DE/EN)",
+      "category": "Data",
+      "estimatedTime": 30,
+      "tool": "Codex",
+      "difficulty": "Medium",
+      "relatedDocs": ["12_Localization_DE_EN.md"],
+      "description": "String tables, LocalizedString components, language switching"
+    },
+    {
+      "id": "6.1_playtesting",
+      "phase": 6,
+      "title": "Playtesting & QA",
+      "category": "Quality",
+      "estimatedTime": 120,
+      "tool": "Manual",
+      "difficulty": "Medium",
+      "relatedDocs": ["02_MVP_Scope.md"],
+      "description": "Run 10+ full games, identify crashes/bugs, balance difficulty curve"
+    },
+    {
+      "id": "6.2_balance",
+      "phase": 6,
+      "title": "Balance Tuning",
+      "category": "Gameplay",
+      "estimatedTime": 60,
+      "tool": "Manual",
+      "difficulty": "Hard",
+      "relatedDocs": ["07_Enemies_HordeDesign.md"],
+      "description": "Adjust enemy stats, weapon damage, spawn rates, loot values"
+    },
+    {
+      "id": "6.3_documentation",
+      "phase": 6,
+      "title": "Final Documentation & Sign-Off",
+      "category": "Process",
+      "estimatedTime": 45,
+      "tool": "Manual",
+      "difficulty": "Easy",
+      "relatedDocs": ["00_README.md"],
+      "description": "Update all docs, create CHANGELOG, finalize attribution, prepare for release"
+    }
+  ],
+  "summary": {
+    "totalPrompts": 32,
+    "byPhase": {
+      "0": 3,
+      "1": 4,
+      "2": 4,
+      "3": 3,
+      "4": 4,
+      "5": 3,
+      "6": 3
+    },
+    "estimatedTotalHours": 45
+  }
+}
