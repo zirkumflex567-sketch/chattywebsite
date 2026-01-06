@@ -279,5 +279,103 @@
       "6": 3
     },
     "estimatedTotalHours": 45
-  }
+  },
+  "templates": [
+    {
+      "id": "tpl_lore_world_pitch",
+      "title": "World Lore Pitch",
+      "category": "Lore",
+      "templateText": "Write a concise lore pitch for {{world_name}}. Theme: {{theme}}. Tone: {{tone}}. Key conflict: {{conflict}}.",
+      "variables": ["world_name", "theme", "tone", "conflict"],
+      "examples": ["Write a concise lore pitch for Ashgrid. Theme: scrapyard survival. Tone: gritty but hopeful. Key conflict: fuel scarcity."]
+    },
+    {
+      "id": "tpl_character_profile",
+      "title": "Character Profile",
+      "category": "Characters",
+      "templateText": "Create a character profile for {{name}} (role: {{role}}). Include goal, flaw, signature skill, and one secret.",
+      "variables": ["name", "role"],
+      "examples": ["Create a character profile for Mira (role: scavenger pilot). Include goal, flaw, signature skill, and one secret."]
+    },
+    {
+      "id": "tpl_enemy_brief",
+      "title": "Enemy Brief",
+      "category": "Enemies",
+      "templateText": "Design an enemy called {{enemy_name}}. Archetype: {{archetype}}. Behavior in combat: {{behavior}}. Weakness: {{weakness}}.",
+      "variables": ["enemy_name", "archetype", "behavior", "weakness"],
+      "examples": ["Design an enemy called Scrap Hyena. Archetype: skirmisher. Behavior in combat: flank and harass. Weakness: loud engines."]
+    },
+    {
+      "id": "tpl_skill_design",
+      "title": "Skill Design",
+      "category": "Skills",
+      "templateText": "Propose a skill named {{skill_name}} for class {{class}}. Effect: {{effect}}. Cooldown: {{cooldown}}. Upgrade path: {{upgrade}}.",
+      "variables": ["skill_name", "class", "effect", "cooldown", "upgrade"],
+      "examples": ["Propose a skill named Ash Drift for class Rider. Effect: dash through enemies. Cooldown: 12s. Upgrade path: reduced cooldown."]
+    },
+    {
+      "id": "tpl_talent_tree",
+      "title": "Talent Tree Node",
+      "category": "Talents",
+      "templateText": "Create a talent node for {{tree_name}}. Node name: {{node}}. Bonus: {{bonus}}. Unlock requirement: {{requirement}}.",
+      "variables": ["tree_name", "node", "bonus", "requirement"],
+      "examples": ["Create a talent node for Mechanic. Node name: Improvised Armor. Bonus: +15% damage reduction. Unlock requirement: Level 8."]
+    },
+    {
+      "id": "tpl_weapon_concept",
+      "title": "Weapon Concept",
+      "category": "Weapons",
+      "templateText": "Design a weapon named {{weapon_name}}. Type: {{type}}. Special effect: {{special}}. Balance note: {{balance}}.",
+      "variables": ["weapon_name", "type", "special", "balance"],
+      "examples": ["Design a weapon named Coil Fang. Type: arc rifle. Special effect: chain lightning. Balance note: short range."]
+    },
+    {
+      "id": "tpl_vfx_prompt",
+      "title": "VFX Prompt",
+      "category": "VFX",
+      "templateText": "Describe a VFX for {{event}}. Colors: {{colors}}. Shape language: {{shapes}}. Duration: {{duration}}.",
+      "variables": ["event", "colors", "shapes", "duration"],
+      "examples": ["Describe a VFX for overheat explosion. Colors: orange/teal. Shape language: shards and smoke. Duration: 1.2s."]
+    },
+    {
+      "id": "tpl_ui_panel",
+      "title": "UI Panel Spec",
+      "category": "UI",
+      "templateText": "Define a UI panel for {{panel}}. Primary actions: {{actions}}. Data shown: {{data}}. Visual style: {{style}}.",
+      "variables": ["panel", "actions", "data", "style"],
+      "examples": ["Define a UI panel for Vehicle Loadout. Primary actions: equip, swap. Data shown: DPS, weight. Visual style: scrapyard HUD."]
+    },
+    {
+      "id": "tpl_model_brief",
+      "title": "3D Model Brief",
+      "category": "3D",
+      "templateText": "Write a 3D model brief for {{asset}}. Poly budget: {{poly}}. Materials: {{materials}}. Key silhouettes: {{silhouette}}.",
+      "variables": ["asset", "poly", "materials", "silhouette"],
+      "examples": ["Write a 3D model brief for WMA bike. Poly budget: 3k. Materials: rusty metal. Key silhouettes: low rider."]
+    },
+    {
+      "id": "tpl_texture_brief",
+      "title": "Texture/Decal Brief",
+      "category": "Textures/Decals",
+      "templateText": "Create a texture/decal brief for {{surface}}. Theme: {{theme}}. Wear level: {{wear}}. Accent color: {{accent}}.",
+      "variables": ["surface", "theme", "wear", "accent"],
+      "examples": ["Create a texture/decal brief for armor panels. Theme: desert scrapyard. Wear level: heavy. Accent color: hazard yellow."]
+    },
+    {
+      "id": "tpl_localization_pack",
+      "title": "Localization Pack",
+      "category": "Localization",
+      "templateText": "Translate the UI copy to {{language}}. Keep tone: {{tone}}. Provide glossary for {{terms}}.",
+      "variables": ["language", "tone", "terms"],
+      "examples": ["Translate the UI copy to German. Keep tone: gritty. Provide glossary for WMA, Overdrive, Scrap."]
+    },
+    {
+      "id": "tpl_vo_lines",
+      "title": "VO Lines",
+      "category": "VO",
+      "templateText": "Write {{count}} VO lines for {{character}} during {{situation}}. Tone: {{tone}}.",
+      "variables": ["count", "character", "situation", "tone"],
+      "examples": ["Write 5 VO lines for the announcer during wave start. Tone: urgent."]
+    }
+  ]
 }
